@@ -1,13 +1,13 @@
 {
-  "version": "0.7.0",
+  "version": "0.7.1",
   "electron": "45.8.2",
-  "notas": "Logo y colores de Abarrotes Diarte. La venta, el buscador y el cobro se parecen a los de la tienda. Cambiaron varias teclas: están a la vista, a la derecha.",
+  "notas": "Buscar producto ahora es F2, como en la tienda.",
   "ligero": {
     "partes": [
-      "0.7.0/ligero.exe"
+      "0.7.1/ligero.exe"
     ],
-    "bytes": 335232,
-    "sha256": "da4bc8d73a0df98a6212c7f8f6cc7050837d76879173724308cae1b7ad4dbd6f"
+    "bytes": 335302,
+    "sha256": "42a4fa4323c3c348e2c77bf7dec081469eb324424e728082acbbbfb5aa679bf2"
   },
   "completo": null
 }
