@@ -1,13 +1,13 @@
 {
-  "version": "0.9.0",
+  "version": "0.10.0",
   "electron": "45.8.2",
-  "notas": "Gastos: pagos pendientes (proveedores, luz, agua, salarios y los tipos que tú agregues) y de dónde se pagaron.\nReportes: ventas por día y por producto, y la ganancia después de gastos.\nAvisos de lo que falta surtir, en el menú y al vender.\nRespaldos automáticos cada media hora y copia en una memoria USB, que se elige en Ajustes.",
+  "notas": "Sección Compras: agrega mercancía al inventario con la foto del ticket (Ctrl+V, arrastrar o elegir) o el XML de la factura. Calcula el costo por pieza, recuerda los nombres de cada proveedor y puede anotar la factura en Gastos.",
   "ligero": {
     "partes": [
-      "0.9.0/ligero.exe"
+      "0.10.0/ligero.exe"
     ],
-    "bytes": 352036,
-    "sha256": "ab7231e46b0028ad5d8738d95cb82461ff762b12ecadf79bdc597c12a4124642"
+    "bytes": 3561231,
+    "sha256": "561f9c3945c522cc80a6d36234f65377d6a382e1ecdb569efc2dc97b6fc8712f"
   },
   "completo": null
 }
