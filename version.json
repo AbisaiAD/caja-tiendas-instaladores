@@ -1,13 +1,13 @@
 {
-  "version": "0.11.0",
+  "version": "0.12.0",
   "electron": "45.8.2",
-  "notas": "Menú por módulos. Nuevo: Inicio con lo pendiente del día, precios y ganancia, mayoreo, pedido sugerido, conteo físico, mermas, proveedores, por cobrar, resultados por mes, gastos que se repiten, empleados, reloj checador y nómina. Si no te gusta, en Ajustes puedes volver a la versión anterior sin perder datos.",
+  "notas": "Agregar mercancía es más fácil: producto, cantidad y precio, y el importe se calcula solo. Cada producto lleva su porcentaje de ganancia y el precio se cierra hacia arriba en pesos completos. Nuevo módulo Buscar: facturas de compra, ventas y productos, por folio, fecha, proveedor o producto. Si no te gusta, en Ajustes puedes volver a la versión anterior sin perder datos.",
   "ligero": {
     "partes": [
-      "0.11.0/ligero.exe"
+      "0.12.0/ligero.exe"
     ],
-    "bytes": 3599557,
-    "sha256": "c9da7d967e2480fc0d7de51b4f74ded15f3a121cbbeaddae499e89ce6fee055c"
+    "bytes": 3607284,
+    "sha256": "b6b0490053e4887be717000cfe903157f30e462bb069efb28e317f58659a3c00"
   },
   "completo": null
 }
