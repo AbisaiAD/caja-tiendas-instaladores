@@ -1,13 +1,13 @@
 {
-  "version": "0.7.1",
+  "version": "0.8.0",
   "electron": "45.8.2",
-  "notas": "Buscar producto ahora es F2, como en la tienda.",
+  "notas": "Devolver uno o varios productos de un ticket. Nadie puede fiar más del límite del cliente. Solo el administrador edita clientes.",
   "ligero": {
     "partes": [
-      "0.7.1/ligero.exe"
+      "0.8.0/ligero.exe"
     ],
-    "bytes": 335302,
-    "sha256": "42a4fa4323c3c348e2c77bf7dec081469eb324424e728082acbbbfb5aa679bf2"
+    "bytes": 338984,
+    "sha256": "3051f4c8d625d0f79b24160e59f43b39eb669f20009831aab317971da00deb39"
   },
   "completo": null
 }
