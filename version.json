@@ -1,13 +1,13 @@
 {
-  "version": "0.5.0",
+  "version": "0.6.0",
   "electron": "45.8.2",
-  "notas": "La pantalla de venta y el buscador se parecen a los de la tienda. Al cobrar se ven Venta, Pago y Cambio en grande. Cambiaron varias teclas: están a la vista, a la derecha.",
+  "notas": "Logo y colores de Abarrotes Diarte. La pantalla de venta y el buscador se parecen a los de la tienda. Cambiaron varias teclas: están a la vista, a la derecha.",
   "ligero": {
     "partes": [
-      "0.5.0/ligero.exe"
+      "0.6.0/ligero.exe"
     ],
-    "bytes": 313408,
-    "sha256": "da3f7ef084f0bf58814cc51cf6331d4300ca1fdc4dc29be334edf554ddfdcfd7"
+    "bytes": 334631,
+    "sha256": "e79f54cbbd77bf32a3833563867d86f0428d846a5cd847d6f1f0461b84930f4c"
   },
   "completo": null
 }
