@@ -1,13 +1,13 @@
 {
-  "version": "0.3.1",
+  "version": "0.4.0",
   "electron": "45.8.2",
-  "notas": "Prueba del botón Actualizar. No cambia nada más.",
+  "notas": "El six sale como producto aparte, con su clave y su precio. Cada six vendido sigue descontando seis piezas.",
   "ligero": {
     "partes": [
-      "0.3.1/ligero.exe"
+      "0.4.0/ligero.exe"
     ],
-    "bytes": 311679,
-    "sha256": "c0595abc5b7aa553aae1f0ebe7b2a64edd7375a01997fcb04a2513320020846d"
+    "bytes": 312061,
+    "sha256": "46ea3ecd5a61c9a4a5e4547988b5efc2ba6825d2c39feb48a5c0099b666ac747"
   },
   "completo": null
 }
