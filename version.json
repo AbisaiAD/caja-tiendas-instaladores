@@ -1,13 +1,13 @@
 {
-  "version": "0.12.1",
+  "version": "0.13.0",
   "electron": "45.8.2",
-  "notas": "Las fechas se escriben y se ven en día/mes/año en toda la caja.",
+  "notas": "Al terminar una venta: imprimir, mandar por WhatsApp o correo, o pedir factura. La caja se bloquea sola si nadie la usa.",
   "ligero": {
     "partes": [
-      "0.12.1/ligero.exe"
+      "0.13.0/ligero.exe"
     ],
-    "bytes": 3608167,
-    "sha256": "05ffe4104379466853b7e3a4c7c958b090f73222af96b542be4d058aea9f3959"
+    "bytes": 3617318,
+    "sha256": "a0676ac6344baf379a983542cec7de452cd8f8869045d6db142adc9203755229"
   },
   "completo": null
 }
