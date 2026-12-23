@@ -1,13 +1,13 @@
 {
-  "version": "0.8.0",
+  "version": "0.8.1",
   "electron": "45.8.2",
-  "notas": "Devolver uno o varios productos de un ticket. Nadie puede fiar más del límite del cliente. Solo el administrador edita clientes.",
+  "notas": "F2 muestra todos los productos en orden alfabético. También trae las devoluciones y el límite de crédito de la 0.8.",
   "ligero": {
     "partes": [
-      "0.8.0/ligero.exe"
+      "0.8.1/ligero.exe"
     ],
-    "bytes": 338984,
-    "sha256": "3051f4c8d625d0f79b24160e59f43b39eb669f20009831aab317971da00deb39"
+    "bytes": 339318,
+    "sha256": "1fd3c8a50d35e0f2ce8c6fdef2a7ff3354564d98129541273ed18834de5201e9"
   },
   "completo": null
 }
