@@ -1,13 +1,13 @@
 {
-  "version": "0.13.0",
+  "version": "0.14.0",
   "electron": "45.8.2",
-  "notas": "Al terminar una venta: imprimir, mandar por WhatsApp o correo, o pedir factura. La caja se bloquea sola si nadie la usa.",
+  "notas": "Corrige errores: peso con coma, restaurar respaldos, costo al deshacer una compra e importar de Excel.",
   "ligero": {
     "partes": [
-      "0.13.0/ligero.exe"
+      "0.14.0/ligero.exe"
     ],
-    "bytes": 3617318,
-    "sha256": "a0676ac6344baf379a983542cec7de452cd8f8869045d6db142adc9203755229"
+    "bytes": 3620507,
+    "sha256": "92b6f4c23291223d4d000de1d52616aa76ea80491ef21598fa189caea818aeba"
   },
   "completo": null
 }
