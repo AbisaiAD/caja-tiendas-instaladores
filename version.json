@@ -1,13 +1,13 @@
 {
-  "version": "0.6.0",
+  "version": "0.7.0",
   "electron": "45.8.2",
-  "notas": "Logo y colores de Abarrotes Diarte. La pantalla de venta y el buscador se parecen a los de la tienda. Cambiaron varias teclas: están a la vista, a la derecha.",
+  "notas": "Logo y colores de Abarrotes Diarte. La venta, el buscador y el cobro se parecen a los de la tienda. Cambiaron varias teclas: están a la vista, a la derecha.",
   "ligero": {
     "partes": [
-      "0.6.0/ligero.exe"
+      "0.7.0/ligero.exe"
     ],
-    "bytes": 334631,
-    "sha256": "e79f54cbbd77bf32a3833563867d86f0428d846a5cd847d6f1f0461b84930f4c"
+    "bytes": 335232,
+    "sha256": "da4bc8d73a0df98a6212c7f8f6cc7050837d76879173724308cae1b7ad4dbd6f"
   },
   "completo": null
 }
