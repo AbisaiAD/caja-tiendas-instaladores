@@ -1,13 +1,13 @@
 {
-  "version": "0.8.1",
+  "version": "0.9.0",
   "electron": "45.8.2",
-  "notas": "F2 muestra todos los productos en orden alfabético. También trae las devoluciones y el límite de crédito de la 0.8.",
+  "notas": "Gastos: pagos pendientes (proveedores, luz, agua, salarios y los tipos que tú agregues) y de dónde se pagaron.\nReportes: ventas por día y por producto, y la ganancia después de gastos.\nAvisos de lo que falta surtir, en el menú y al vender.\nRespaldos automáticos cada media hora y copia en una memoria USB, que se elige en Ajustes.",
   "ligero": {
     "partes": [
-      "0.8.1/ligero.exe"
+      "0.9.0/ligero.exe"
     ],
-    "bytes": 339318,
-    "sha256": "1fd3c8a50d35e0f2ce8c6fdef2a7ff3354564d98129541273ed18834de5201e9"
+    "bytes": 352036,
+    "sha256": "ab7231e46b0028ad5d8738d95cb82461ff762b12ecadf79bdc597c12a4124642"
   },
   "completo": null
 }
