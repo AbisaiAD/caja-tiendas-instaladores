@@ -1,13 +1,13 @@
 {
-  "version": "0.15.0",
+  "version": "0.16.0",
   "electron": "45.8.2",
-  "notas": "Corrige errores: retiros mayores que el efectivo, códigos que no existen, descuentos, reportes y registros repetidos.",
+  "notas": "Práctica aparte de tu tienda, código por si olvidas el PIN, corte por billetes, etiquetas, conteo de 10 al día, caducidades, avisos por cajero y colores nuevos.",
   "ligero": {
     "partes": [
-      "0.15.0/ligero.exe"
+      "0.16.0/ligero.exe"
     ],
-    "bytes": 3625075,
-    "sha256": "bb7d734ddc0e6ed25dc19478577a4cbdd2f9171947f72230f195272765fb78bc"
+    "bytes": 3647649,
+    "sha256": "e7b0e07601c3e7b2707a647735a0840f325dc67689cf5e8a2c326f0428d87c3f"
   },
   "completo": null
 }
