@@ -1,0 +1,26 @@
+[
+  {
+    "version": "0.10.0",
+    "electron": "45.8.2",
+    "base": 8,
+    "ligero": {
+      "partes": [
+        "0.10.0/ligero.exe"
+      ],
+      "bytes": 3561231,
+      "sha256": "561f9c3945c522cc80a6d36234f65377d6a382e1ecdb569efc2dc97b6fc8712f"
+    }
+  },
+  {
+    "version": "0.11.0",
+    "electron": "45.8.2",
+    "base": 9,
+    "ligero": {
+      "partes": [
+        "0.11.0/ligero.exe"
+      ],
+      "bytes": 3599557,
+      "sha256": "c9da7d967e2480fc0d7de51b4f74ded15f3a121cbbeaddae499e89ce6fee055c"
+    }
+  }
+]

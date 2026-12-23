@@ -1,13 +1,13 @@
 {
-  "version": "0.10.0",
+  "version": "0.11.0",
   "electron": "45.8.2",
-  "notas": "Sección Compras: agrega mercancía al inventario con la foto del ticket (Ctrl+V, arrastrar o elegir) o el XML de la factura. Calcula el costo por pieza, recuerda los nombres de cada proveedor y puede anotar la factura en Gastos.",
+  "notas": "Menú por módulos. Nuevo: Inicio con lo pendiente del día, precios y ganancia, mayoreo, pedido sugerido, conteo físico, mermas, proveedores, por cobrar, resultados por mes, gastos que se repiten, empleados, reloj checador y nómina. Si no te gusta, en Ajustes puedes volver a la versión anterior sin perder datos.",
   "ligero": {
     "partes": [
-      "0.10.0/ligero.exe"
+      "0.11.0/ligero.exe"
     ],
-    "bytes": 3561231,
-    "sha256": "561f9c3945c522cc80a6d36234f65377d6a382e1ecdb569efc2dc97b6fc8712f"
+    "bytes": 3599557,
+    "sha256": "c9da7d967e2480fc0d7de51b4f74ded15f3a121cbbeaddae499e89ce6fee055c"
   },
   "completo": null
 }
