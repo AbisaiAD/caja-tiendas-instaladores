@@ -1,13 +1,13 @@
 {
-  "version": "0.4.0",
+  "version": "0.5.0",
   "electron": "45.8.2",
-  "notas": "El six sale como producto aparte, con su clave y su precio. Cada six vendido sigue descontando seis piezas.",
+  "notas": "La pantalla de venta y el buscador se parecen a los de la tienda. Al cobrar se ven Venta, Pago y Cambio en grande. Cambiaron varias teclas: están a la vista, a la derecha.",
   "ligero": {
     "partes": [
-      "0.4.0/ligero.exe"
+      "0.5.0/ligero.exe"
     ],
-    "bytes": 312061,
-    "sha256": "46ea3ecd5a61c9a4a5e4547988b5efc2ba6825d2c39feb48a5c0099b666ac747"
+    "bytes": 313408,
+    "sha256": "da3f7ef084f0bf58814cc51cf6331d4300ca1fdc4dc29be334edf554ddfdcfd7"
   },
   "completo": null
 }
