@@ -1,13 +1,13 @@
 {
-  "version": "0.16.0",
+  "version": "0.16.1",
   "electron": "45.8.2",
-  "notas": "Práctica aparte de tu tienda, código por si olvidas el PIN, corte por billetes, etiquetas, conteo de 10 al día, caducidades, avisos por cajero y colores nuevos.",
+  "notas": "Interfaz más limpia y cómoda: menos negritas, renglón elegido en azul suave, encabezado compacto, y el total y Cobrar (F12) más visibles.",
   "ligero": {
     "partes": [
-      "0.16.0/ligero.exe"
+      "0.16.1/ligero.exe"
     ],
-    "bytes": 3647649,
-    "sha256": "e7b0e07601c3e7b2707a647735a0840f325dc67689cf5e8a2c326f0428d87c3f"
+    "bytes": 3647866,
+    "sha256": "37952900e0d213ced36dd8f32d4de392c8bb3a9d0cb96c12ae85e2e3b66f903c"
   },
   "completo": null
 }
