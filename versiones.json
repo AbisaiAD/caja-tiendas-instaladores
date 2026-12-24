@@ -106,5 +106,17 @@
       "bytes": 3647866,
       "sha256": "37952900e0d213ced36dd8f32d4de392c8bb3a9d0cb96c12ae85e2e3b66f903c"
     }
+  },
+  {
+    "version": "0.17.4",
+    "electron": "45.8.2",
+    "base": 17,
+    "ligero": {
+      "partes": [
+        "0.17.4/ligero.exe"
+      ],
+      "bytes": 3675038,
+      "sha256": "3ceccc99ebf39e83c42134fd8de1d0f2cdaf98589917625d95e3cfda97ade1e2"
+    }
   }
 ]

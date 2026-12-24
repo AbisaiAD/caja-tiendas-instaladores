@@ -1,13 +1,13 @@
 {
-  "version": "0.16.1",
+  "version": "0.17.4",
   "electron": "45.8.2",
-  "notas": "Interfaz más limpia y cómoda: menos negritas, renglón elegido en azul suave, encabezado compacto, y el total y Cobrar (F12) más visibles.",
+  "notas": "Ya puedes conectar tu caja con otras: tu computadora como matriz y cada tienda como sucursal. Ves sus ventas, devoluciones y cortes, y tus precios les llegan solos. También corrige errores al restaurar respaldos y al devolver.",
   "ligero": {
     "partes": [
-      "0.16.1/ligero.exe"
+      "0.17.4/ligero.exe"
     ],
-    "bytes": 3647866,
-    "sha256": "37952900e0d213ced36dd8f32d4de392c8bb3a9d0cb96c12ae85e2e3b66f903c"
+    "bytes": 3675038,
+    "sha256": "3ceccc99ebf39e83c42134fd8de1d0f2cdaf98589917625d95e3cfda97ade1e2"
   },
   "completo": null
 }
