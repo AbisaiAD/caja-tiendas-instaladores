@@ -1,13 +1,13 @@
 {
-  "version": "0.18.0",
+  "version": "0.18.1",
   "electron": "45.8.2",
-  "notas": "Desde la matriz ya puedes entrar a cada tienda, ver todo lo suyo y mandarle cambios. Actualiza la matriz y todas las tiendas.",
+  "notas": "Las ventas y los cambios se ven casi al instante entre la matriz y las tiendas. Actualiza la matriz y todas las tiendas.",
   "ligero": {
     "partes": [
-      "0.18.0/ligero.exe"
+      "0.18.1/ligero.exe"
     ],
-    "bytes": 3687618,
-    "sha256": "05ce8505819cc5c21857040a2a042cb5caa5d0d91e488f78c5d17e49c865fb14"
+    "bytes": 3689649,
+    "sha256": "c12bfd87e2025d53e59ef5a66818d3868666fa0dd08dc256050ac5e63b848f3e"
   },
   "completo": null
 }
