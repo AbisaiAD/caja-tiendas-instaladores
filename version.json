@@ -1,13 +1,13 @@
 {
-  "version": "0.17.4",
+  "version": "0.17.5",
   "electron": "45.8.2",
-  "notas": "Ya puedes conectar tu caja con otras: tu computadora como matriz y cada tienda como sucursal. Ves sus ventas, devoluciones y cortes, y tus precios les llegan solos. También corrige errores al restaurar respaldos y al devolver.",
+  "notas": "Al restaurar un respaldo en una computadora nueva, la caja ya reconoce el de su misma tienda aunque haya cambiado todo el personal.",
   "ligero": {
     "partes": [
-      "0.17.4/ligero.exe"
+      "0.17.5/ligero.exe"
     ],
-    "bytes": 3675038,
-    "sha256": "3ceccc99ebf39e83c42134fd8de1d0f2cdaf98589917625d95e3cfda97ade1e2"
+    "bytes": 3675389,
+    "sha256": "433a12e0058f12576622214bbd5b14f335c2e550740918998fe5b21d2fc9dbd9"
   },
   "completo": null
 }
